@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/VERSION-2.0-5B9BF0?style=for-the-badge" alt="Version 2.0">
+  <a href="https://github.com/Vespeuz/texture-driven-vfx-skill/releases/latest"><img src="https://img.shields.io/badge/VERSION-2.0-5B9BF0?style=for-the-badge" alt="Version 2.0"></a>
   <img src="https://img.shields.io/badge/PYTHON-3.10%2B-3C53B6?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.10+">
   <img src="https://img.shields.io/badge/OUTPUT-GLTF%202.0%20%7C%20GLB-5B9BF0?style=for-the-badge" alt="Output: glTF 2.0 / GLB">
   <a href="LICENSE"><img src="https://img.shields.io/badge/LICENSE-UNLICENSE-3C53B6?style=for-the-badge" alt="License: The Unlicense"></a>
